@@ -22,35 +22,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Oracle ZFS Storage Appliance & OCI File Storage](https://oracle.com)**  
-  Enterprise hybrid NAS/SAN storage appliance engineered for Oracle Database workloads featuring Hybrid Storage Pools, DTrace storage analytics, inline compression, and RMAN acceleration.
-
-- **[NetApp ONTAP & Cloud Volumes ONTAP](https://netapp.com)**  
-  Industry-benchmark unified data management OS delivering multiprotocol NAS (NFS/SMB) and SAN (FC/iSCSI/NVMe-oF), SnapMirror replication, inline deduplication, and autonomous ransomware protection.
-
-- **[Dell PowerScale (formerly Isilon)](https://dell.com)**  
-  Scale-out NAS platform powered by the OneFS distributed filesystem scaling to tens of petabytes in a single namespace with multiprotocol NFS, SMB, S3, and HDFS access.
-
-- **[Pure Storage FlashArray & FlashBlade](https://purestorage.com)**  
-  All-flash enterprise block (SAN) and unified fast file/object (NAS) platforms renowned for Evergreen non-disruptive hardware upgrades, SafeMode immutable snapshots, and ultra-low NVMe latency.
-
-- **[HPE Alletra Storage MP](https://hpe.com)**  
-  Cloud-native, disaggregated NVMe block and file storage infrastructure managed via HPE GreenLake with AI-driven predictive AIOps and 100% data availability guarantees.
-
-- **[Qumulo Scale-Anywhere File Data Platform](https://qumulo.com)**  
-  Software-defined scale-out enterprise NAS delivering real-time file system analytics, multiprotocol SMB/NFS/S3 access, and seamless hybrid cloud replication across on-premises and AWS/Azure/GCP.
-
-- **[VAST Data Platform](https://vastdata.com)**  
-  Disaggregated Shared-Everything (DASE) all-flash scale-out storage architecture unifying high-throughput NFS/SMB/S3 file and object access for exabyte-scale AI and HPC data lakes.
-
-- **[Synology Enterprise Storage (SA / HD / UC Series)](https://synology.com)**  
-  High-density rackmount NAS and dual-controller active-active SAN appliances offering Btrfs/ZFS data protection, Snapshot Replication, VMware/Hyper-V certification, and license-free management.
-
-- **[TrueNAS Enterprise (by iXsystems)](https://truenas.com)**  
-  Turnkey, dual-controller High Availability (HA) ZFS storage appliances delivering unified NFS, SMB, iSCSI, Fibre Channel, and S3 storage backed by 24/7 enterprise SLA support.
-
-- **[IBM FlashSystem](https://ibm.com)**  
-  Enterprise NVMe all-flash SAN storage array featuring IBM FlashCore Modules with hardware-accelerated inline compression, Safeguarded Copy cyber-resilience, and Virtualize clustering.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Dell PowerScale (formerly Isilon)](https://dell.com)** | Scale-out NAS platform powered by OneFS distributed filesystem scaling to tens of petabytes in a single namespace with multiprotocol NFS, SMB, S3, and HDFS access. | ~$600+/TB/yr (AWS/Azure APEX File Storage software subscription); hardware nodes start in the $10,000s | No self-service free tier; enterprise Proof of Concept (PoC) / pilot available via Dell sales | $113.5B annual revenue (Dell Technologies FY26) |
+| **[IBM FlashSystem](https://ibm.com)** | Enterprise NVMe all-flash SAN storage array featuring IBM FlashCore Modules with hardware-accelerated inline compression, Safeguarded Copy cyber-resilience, and Virtualize clustering. | ~$18,400+ (entry FlashSystem 5000/5600 hardware); ~$0.026/GB/mo for IBM Storage Ceph | 14-day (2-week) free on-premises FlashSystem test drive; 60-day free trial for IBM Storage Ceph Pro | ~$69.8B–$70.0B annual revenue (IBM 2026 TTM) |
+| **[Oracle ZFS Storage Appliance & OCI File Storage](https://oracle.com)** | Enterprise hybrid NAS/SAN storage appliance and cloud NFS service featuring Hybrid Storage Pools, DTrace storage analytics, inline compression, and RMAN acceleration. | $0.30/GB/mo (OCI File Storage standard PAYG) | 30-day free trial with $300 OCI cloud credits (not included in Always Free tier) | $67.4B annual revenue (Oracle FY26) |
+| **[HPE Alletra Storage MP](https://hpe.com)** | Cloud-native, disaggregated NVMe block and file storage infrastructure managed via HPE GreenLake with AI-driven predictive AIOps and 100% data availability guarantees. | Custom enterprise quote via HPE GreenLake (1-, 3-, or 5-yr TB-based subscription) | No self-service hardware free tier; AWS Marketplace software trial (AWS infra billed) & GreenLake Central SaaS console trials | $46.7B annual revenue (HPE FY26) |
+| **[NetApp ONTAP & Cloud Volumes ONTAP](https://netapp.com)** | Unified data management OS delivering multiprotocol NAS (NFS/SMB) and SAN (FC/iSCSI/NVMe-oF), SnapMirror replication, inline deduplication, and ransomware protection. | ~$0.062/TiB/hr (Cloud Volumes ONTAP Essentials PAYG, plus cloud infra) | Free forever up to 500 GB (0.5 TiB) capacity on CVO; 30-day free trial for add-on services like Cloud Backup | $6.93B annual revenue (NetApp FY26) |
+| **[Pure Storage FlashArray & FlashBlade](https://purestorage.com)** | All-flash enterprise block (SAN) and unified fast file/object (NAS) platforms with Evergreen non-disruptive upgrades, SafeMode immutable snapshots, and ultra-low NVMe latency. | Custom enterprise quote via Evergreen//One (per-GiB/mo 1–3 yr commitment) | No self-service hardware free tier; structured Proof of Concept (PoC) / test-drive pilot via sales | $3.7B annual revenue (Pure Storage FY26) |
+| **[Synology Enterprise Storage (SA / HD / UC Series)](https://synology.com)** | High-density rackmount NAS and dual-controller active-active SAN appliances offering Btrfs/ZFS data protection, Snapshot Replication, and license-free management. | $7.99/TB/mo or $79.99/TB/yr (C2 OneStorage; $29.99/yr for 300 GB); enterprise chassis from ~$1,500–$4,000+ diskless | 30-day free trial for Synology C2 cloud storage & backup services | ~$500M–$720M est. annual revenue (Private) |
+| **[VAST Data Platform](https://vastdata.com)** | Disaggregated Shared-Everything (DASE) all-flash scale-out storage architecture unifying high-throughput NFS/SMB/S3 file and object access for exabyte-scale AI and HPC data lakes. | Custom enterprise quote via Gemini model (Fixed Capacity per TB & Fixed Compute per CPU core; multi-$100K+ minimums) | No self-service free tier; enterprise Proof of Concept (PoC) arranged through VAST Data sales | $500M+ CARR / $30B valuation |
+| **[Qumulo Scale-Anywhere File Data Platform](https://qumulo.com)** | Software-defined scale-out enterprise NAS delivering real-time file system analytics, multiprotocol SMB/NFS/S3 access, and seamless hybrid cloud replication across on-prem and AWS/Azure/GCP. | ~$26.60/TB/mo Hot ($9.20/TB/mo Cold) on AWS CNQ; $3,700/mo for 100 TB Hot on Azure ANQ | 7-day free trial on Azure Native Qumulo (ANQ Hot); PoC evaluation credits on AWS/GCP via sales | ~$115M est. ARR / $1.2B valuation |
+| **[TrueNAS Enterprise (by iXsystems)](https://truenas.com)** | Turnkey, dual-controller High Availability (HA) ZFS storage appliances delivering unified NFS, SMB, iSCSI, Fibre Channel, and S3 storage backed by 24/7 enterprise SLA support. | Under $10,000 starting (entry H-Series HA appliance); TrueNAS Connect Business Starter from $300/yr | Free forever TrueNAS Community Edition OS (self-hosted) & free online TrueNAS Browser Demo (no hardware free trial) | $100M+ annual bookings (Private) |
 
 ## Open-Source GitHub Projects
 
