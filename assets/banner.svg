@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Enterprise NAS &amp; SAN Storage Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#111a33"/>
+      <stop offset="100%" stop-color="#0d1528"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Storage Fabric Data-Flow Lines (Background) -->
+  <g fill="none" stroke-width="2" opacity="0.45">
+    <path d="M 40 265 Q 320 225 600 265 T 1160 250" stroke="#38bdf8" stroke-dasharray="10 14">
+      <animate attributeName="stroke-dashoffset" values="0;-48" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 282 Q 360 305 680 272 T 1160 285" stroke="#818cf8" stroke-dasharray="8 16">
+      <animate attributeName="stroke-dashoffset" values="0;48" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Decorative Storage Node Cluster (Right Side, Background) -->
+  <g transform="translate(975, 72)" opacity="0.85">
+    <rect x="0" y="0" width="150" height="36" rx="8" fill="#16203a" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="20" cy="18" r="5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="36" y="13" width="94" height="10" rx="4" fill="#253559"/>
+
+    <rect x="0" y="48" width="150" height="36" rx="8" fill="#16203a" stroke="#818cf8" stroke-width="1.5"/>
+    <circle cx="20" cy="66" r="5" fill="#818cf8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="36" y="61" width="94" height="10" rx="4" fill="#253559"/>
+
+    <rect x="0" y="96" width="150" height="36" rx="8" fill="#16203a" stroke="#c084fc" stroke-width="1.5"/>
+    <circle cx="20" cy="114" r="5" fill="#c084fc">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="36" y="109" width="94" height="10" rx="4" fill="#253559"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always Crisp and Unobstructed) -->
+  <g transform="translate(68, 92)">
+    <rect x="0" y="-32" width="215" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="14" y="-15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8" letter-spacing="0.8">ENTERPRISE STORAGE ECOSYSTEM</text>
+
+    <text x="0" y="34" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc">
+      Awesome Enterprise
+    </text>
+    <text x="0" y="84" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="url(#accentGrad)">
+      NAS &amp; SAN Storage
+    </text>
+    <text x="0" y="124" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#cbd5e1">
+      NFS/SMB • iSCSI • NVMe-oF • Fibre Channel • Distributed Filesystems • CoW &amp; CSI
+    </text>
+  </g>
+</svg>
